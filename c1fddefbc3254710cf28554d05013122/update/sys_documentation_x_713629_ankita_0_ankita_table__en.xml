@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Ankita - Table" language="en" table="x_713629_ankita_0_ankita_table">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Ankita - Table</label>
+            <language>en</language>
+            <name>x_713629_ankita_0_ankita_table</name>
+            <plural>Ankita - Tables</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>ankita.n</sys_created_by>
+            <sys_created_on>2026-06-25 05:55:48</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Ankita - Table</sys_name>
+            <sys_package display_value="Ankita App" source="x_713629_ankita_0">c1fddefbc3254710cf28554d05013122</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Ankita App">c1fddefbc3254710cf28554d05013122</sys_scope>
+            <sys_update_name>sys_documentation_x_713629_ankita_0_ankita_table__en</sys_update_name>
+            <sys_updated_by>ankita.n</sys_updated_by>
+            <sys_updated_on>2026-06-25 05:55:48</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

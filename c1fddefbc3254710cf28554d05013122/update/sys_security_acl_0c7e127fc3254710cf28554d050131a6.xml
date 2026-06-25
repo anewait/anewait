@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Allow create for records in x_713629_ankita_0_ankita_table, for users with role x_713629_ankita_0.admin.</description>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_713629_ankita_0_ankita_table</name>
+        <operation display_value="create">create</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>ankita.n</sys_created_by>
+        <sys_created_on>2026-06-25 05:55:56</sys_created_on>
+        <sys_id>0c7e127fc3254710cf28554d050131a6</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>x_713629_ankita_0_ankita_table</sys_name>
+        <sys_package display_value="Ankita App" source="x_713629_ankita_0">c1fddefbc3254710cf28554d05013122</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Ankita App">c1fddefbc3254710cf28554d05013122</sys_scope>
+        <sys_update_name>sys_security_acl_0c7e127fc3254710cf28554d050131a6</sys_update_name>
+        <sys_updated_by>ankita.n</sys_updated_by>
+        <sys_updated_on>2026-06-25 05:55:57</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>
