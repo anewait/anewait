@@ -59,7 +59,7 @@
         <sc_ic_version/>
         <sc_template display_value="AES Standard items in Service Catalog">03302dd377023010f082d599cf5a99ba</sc_template>
         <secondary_owners/>
-        <short_description>Ankita - Demo Cat item short description</short_description>
+        <short_description>Ankita - Demo Cat item short description-test</short_description>
         <show_variable_help_on_load>false</show_variable_help_on_load>
         <start_closed>false</start_closed>
         <state/>
@@ -67,21 +67,21 @@
         <sys_created_by>ankita.n</sys_created_by>
         <sys_created_on>2026-06-25 05:59:22</sys_created_on>
         <sys_id>223f5ebfc3254710cf28554d050131ab</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name>Ankita - Demo Cat item</sys_name>
         <sys_package display_value="Ankita App" source="x_713629_ankita_0">c1fddefbc3254710cf28554d05013122</sys_package>
         <sys_policy/>
         <sys_scope display_value="Ankita App">c1fddefbc3254710cf28554d05013122</sys_scope>
         <sys_update_name>sc_cat_item_223f5ebfc3254710cf28554d050131ab</sys_update_name>
         <sys_updated_by>ankita.n</sys_updated_by>
-        <sys_updated_on>2026-06-25 09:57:26</sys_updated_on>
+        <sys_updated_on>2026-06-25 10:17:35</sys_updated_on>
         <taxonomy_topic/>
         <template/>
         <template_manager_roles/>
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>6</version>
+        <version>7</version>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>
